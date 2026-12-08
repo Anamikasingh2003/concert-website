@@ -1,0 +1,331 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: grey;
+}
+
+
+/* MAIN CONTAINER */
+
+.main {
+    width: 100%;
+    min-height: 100vh;
+    background-color: grey;
+    padding-bottom: 20px;
+}
+
+
+/* NAVIGATION BAR */
+
+nav {
+    width: 100%;
+    min-height: 60px;
+    background-color: black;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 10px 35px;
+}
+
+.logo {
+    color: white;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+
+nav button {
+    border: none;
+    border-radius: 25px;
+    background: #55bce8;
+    color: white;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+
+/* EVENT BANNER */
+
+.Eventpage {
+    width: 90%;
+    max-width: 1300px;
+    height: 200px;
+
+    margin: 20px auto;
+
+    position: relative;
+}
+
+.Eventpage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.Eventpage h1 {
+    position: absolute;
+    top: 25px;
+    right: 30px;
+
+    color: white;
+    font-size: 42px;
+    font-style: italic;
+}
+
+
+/* THUMBNAIL CONTAINER */
+
+.thumbnail {
+    width: 90%;
+    max-width: 1300px;
+
+    margin: 20px auto;
+
+    display: flex;
+    gap: 20px;
+    align-items: stretch;
+}
+
+
+/* ALL FOUR CARDS */
+
+.thumbnail > div {
+    flex: 1;
+    min-width: 0;
+    background-color: white;
+}
+
+
+/* CARD IMAGES */
+
+.thumbnail img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* CARD TEXT */
+
+.thumbnail span,
+.thumbnail h2,
+.thumbnail small,
+.thumbnail p {
+    display: block;
+    margin: 10px 12px;
+}
+
+.thumbnail span {
+    color: grey;
+    font-size: 12px;
+}
+
+.thumbnail h2 {
+    font-size: 19px;
+}
+
+.thumbnail small {
+    color: #55bce8;
+}
+
+.thumbnail p {
+    font-size: 13px;
+    line-height: 19px;
+}
+
+
+/* CARD BUTTON */
+
+.thumbnail button {
+    border: none;
+    border-radius: 25px;
+    background: #55bce8;
+    color: white;
+    cursor: pointer;
+
+    padding: 10px 15px;
+    margin: 8px 12px 15px;
+}
+
+
+
+/* TABLET RESPONSIVE DESIGN */
+
+
+@media screen and (max-width: 900px) {
+
+    /* Navbar */
+
+    nav {
+        padding: 12px 20px;
+    }
+
+    .links {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+
+    /* Event Banner */
+
+    .Eventpage {
+        width: 95%;
+        height: 180px;
+    }
+
+    .Eventpage h1 {
+        font-size: 35px;
+    }
+
+
+    /* Cards */
+
+    .thumbnail {
+        width: 95%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .thumbnail > div {
+        flex: 0 0 calc(50% - 10px);
+    }
+
+    .thumbnail img {
+        height: 220px;
+    }
+
+}
+
+
+/* ================================= */
+/* MOBILE RESPONSIVE DESIGN */
+/* ================================= */
+
+@media screen and (max-width: 600px) {
+
+    /* Navbar */
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 10px;
+    }
+
+    .logo h2 {
+        font-size: 22px;
+    }
+
+    .links {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    nav button {
+        padding: 10px 18px;
+    }
+
+
+    /* Event Banner */
+
+    .Eventpage {
+        width: 95%;
+        height: 150px;
+        margin: 15px auto;
+    }
+
+    .Eventpage h1 {
+        font-size: 28px;
+        top: 20px;
+        right: 15px;
+    }
+
+
+    /* Thumbnail Cards */
+
+    .thumbnail {
+        width: 90%;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .thumbnail > div {
+        width: 100%;
+        flex: none;
+        max-width: 400px;
+    }
+
+    .thumbnail img {
+        width: 100%;
+        height: 220px;
+    }
+
+    .thumbnail h2 {
+        font-size: 20px;
+    }
+
+    .thumbnail p {
+        font-size: 14px;
+        line-height: 21px;
+    }
+
+}
+
+
+/* ================================= */
+/* SMALL MOBILE SCREENS */
+/* ================================= */
+
+@media screen and (max-width: 350px) {
+
+    .logo h2 {
+        font-size: 19px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .Eventpage {
+        height: 120px;
+    }
+
+    .Eventpage h1 {
+        font-size: 23px;
+    }
+
+    .thumbnail img {
+        height: 180px;
+    }
+
+    .thumbnail h2 {
+        font-size: 17px;
+    }
+
+}
